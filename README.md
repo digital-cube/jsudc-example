@@ -1,5 +1,5 @@
 > **This repository has moved.** Development continues in the monorepo
-> [digital-cube/jsudc](https://github.com/digital-cube/jsudc), under `<dir>`.
+> [digital-cube/jsudc](https://github.com/digital-cube/jsudc), under `examples/app`.
 > This repository is archived and read-only. The npm package name is unchanged.
 
 
